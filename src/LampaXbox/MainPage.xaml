@@ -1,0 +1,89 @@
+<Page
+    x:Class="LampaXbox.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:Microsoft.UI.Xaml.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="#1D1F20">
+
+    <Grid x:Name="RootGrid" RequiresPointer="Never">
+        <controls:WebView2
+            x:Name="Browser"
+            Loaded="Browser_Loaded"
+            NavigationCompleted="Browser_NavigationCompleted" />
+
+        <Grid x:Name="LoadingPanel" Background="#1D1F20">
+            <StackPanel
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Spacing="14">
+                <TextBlock
+                    Text="Lampa"
+                    FontSize="52"
+                    FontWeight="SemiBold"
+                    Foreground="#F5C518"
+                    HorizontalAlignment="Center" />
+                <ProgressRing
+                    IsActive="True"
+                    Width="48"
+                    Height="48"
+                    Foreground="White" />
+                <TextBlock
+                    x:Name="LoadingText"
+                    Text="Загрузка…"
+                    Foreground="#B8B8B8"
+                    HorizontalAlignment="Center" />
+            </StackPanel>
+        </Grid>
+
+        <Grid
+            x:Name="ErrorPanel"
+            Background="#F21D1F20"
+            Visibility="Collapsed">
+            <StackPanel
+                MaxWidth="900"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Spacing="12">
+                <TextBlock
+                    Text="Не удалось загрузить Lampa"
+                    FontSize="34"
+                    FontWeight="SemiBold"
+                    Foreground="White"
+                    TextWrapping="Wrap"
+                    HorizontalAlignment="Center" />
+                <TextBlock
+                    x:Name="ErrorText"
+                    Foreground="#D0D0D0"
+                    FontSize="18"
+                    TextWrapping="Wrap"
+                    TextAlignment="Center" />
+                <TextBlock
+                    Text="A — повторить"
+                    Foreground="#F5C518"
+                    FontSize="20"
+                    Margin="0,20,0,0"
+                    HorizontalAlignment="Center" />
+            </StackPanel>
+        </Grid>
+
+        <Border
+            x:Name="DebugPanel"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Margin="24"
+            Padding="12,8"
+            Background="#CC000000"
+            CornerRadius="6"
+            Visibility="Collapsed">
+            <TextBlock
+                x:Name="DebugText"
+                Foreground="#9AE6B4"
+                FontFamily="Consolas"
+                FontSize="14"
+                TextWrapping="Wrap" />
+        </Border>
+    </Grid>
+</Page>

@@ -1,0 +1,9 @@
+Lampa Xbox is an unofficial UWP wrapper for the Lampa web application.
+
+Lampa is a separate project by its authors and is distributed under GPL-2.0:
+https://github.com/yumata/lampa-source
+
+This repository contains only the wrapper code and placeholder assets. The
+Lampa build output is generated locally from the user's fork and is excluded
+from version control. Any distribution of a combined build must comply with
+GPL-2.0 and with the rights to the content and trademarks involved.

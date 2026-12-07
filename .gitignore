@@ -1,0 +1,17 @@
+.vs/
+bin/
+obj/
+AppPackages/
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+*.cer
+*.pfx
+*.user
+*.suo
+*.log
+
+# Generated from the Lampa fork by scripts/prepare-lampa.*
+src/LampaXbox/Web/lampa/*
+!src/LampaXbox/Web/lampa/.gitkeep
