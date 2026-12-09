@@ -80,6 +80,7 @@ scripts/prepare-lampa.ps1|sh    — сборка ассетов из форка
 **Choose Certificate** → **Create test certificate**. Для Dev Mode этого достаточно.
 
 Более подробные заметки по WebView2, UA и отладке: `docs/xbox-notes.md`.
+Чек-лист скрытой публикации в Store: `docs/store-checklist.md`.
 
 ## Управление
 
